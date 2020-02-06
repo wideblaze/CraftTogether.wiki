@@ -1,0 +1,92 @@
+# Install Issues:
+## How do I install the CraftTogether modpack? I downloaded it from Curse Forge but Minecraft just loads as vanilla?
+* CraftTogether needs to be installed using the [Twitch Launcher](https://www.twitch.tv/downloads) After you install that, Start the Twitch Launcher > Click on "MODS" top navigation > Minecraft > Browse Modpacks > Search for "CraftTogether" > Install
+
+## I can't find the modpack install when I search for "Craft Together"
+* Use "CraftTogether" without a space when you search and the pack will show up. The curseforge search system doesn't do fuzzy matching. 
+
+## The pack won't download or some mod fails to download
+* Curse Forge often has temporary issues where files can not be downloaded. Try again (and keep trying if needed) in a few minutes. Unfortunately, this can take some time to clear.
+
+# Launch Issues:
+
+## If you are seeing an error that says: "Failed to download file, the file contents differ from what was expected. Name: jna-4.4.0.jar"
+
+* This is a known Minecraft bug. Follow these instructions to fix: https://youtu.be/xAnj0aVDT1A
+
+## I can't click play to start launching the pack or the game crashed during the load.
+* Check your curse launcher settings is set to Native Launcher. Twitch Launcher > Settings > Minecraft > Launcher > Launcher Method: Native Launcher
+
+## If you get an error that says: "System Can't Find Specified File" when launching pack
+* Reinstall twitch: https://www.reddit.com/r/Twitch/comments/8kslnx/error_the_system_cant_find_the_specified_file/
+
+# Crash Issues:
+## My game crashed
+* Try to reload it. Modded Minecraft is held together with duct tape and bubble gum. Crashes will happen from time to time.
+## My game keeps crashing even after I reloaded it, I can't get it to stop crashing
+* Please report it here: [CraftTogether Issues Log](https://github.com/wideblaze/CraftTogether/issues). Please use [Pastebin](https://pastebin.com) or similar service to upload logs (latest.log) to issue report if you do not get a link from the crash screen.
+
+# Lag Issues:
+## My Computer is a Potato
+* DigSite minimum recommended RAM is 4GB
+* However, it's a fairly lightweight pack and can run on as low as 2GB if you modify your video settings.
+### Video Settings for potatoes:
+* Particles: Minimum
+* Graphics: Fast (Instead of fancy)
+* Render distance: lower
+* Clouds: off
+* Smooth Lighting: Minimum
+* Turn off minimap when not using
+
+# Modpack Bugs:
+## I found a bug!
+* Please report it here: [CraftTogether Issues Log](https://github.com/wideblaze/CraftTogether/issues)
+
+# Multi-player Server Issues:
+## How do I install the CraftTogether server?
+* Easiest option is to find a provider such as [Akliz](https://www.akliz.net/wideblaze) that has a [DigSite Server 1-click install](https://www.akliz.net/wideblaze).
+* Do it yourself: Download the CraftTogether from the additional files on [CurseForge](https://www.curseforge.com/minecraft/modpacks/crafttogether/files) unzip, and read the [settings info](https://github.com/wideblaze/DigSite/blob/master/server-source-files/DigSite-README.md) and [install instructions](https://github.com/wideblaze/DigSite/blob/master/server-source-files/ATM-README.md)
+
+## Can't I just use Hamachi instead of running a server?
+* It's possible. The recommendation is to use a server [and do port forwarding if running on your home computer] instead of Hamachi. It's up to you to decide if Hamachi (or like product) is a better choice for you. 
+* My take is that Hamachi 1) requires installing additional proprietary software, 2) non-trivial [security concerns,](https://en.wikipedia.org/wiki/LogMeIn_Hamachi#Security) 3) You really need to trust the people you give access to, 4) limit of 5 computers connecting (free version), 5) it was created for VPNs and opens more access to your network than port forwarding
+* [Gamepedia Tutorials/Hamachi connection LAN](https://minecraft.gamepedia.com/Tutorials/Hamachi_connection_LAN)
+
+## I can't start my server
+* Check server logs for clues:
+```
+logs/lastest.log       (primary log file for server, this is where to look)
+logs/debug.log         (additional info may be found here)
+
+logs/serverstart.log   (if you are using the provided script)
+```
+it may be helpful to delete all logs and try to start the server again in order to reduce the size of the logs to review
+* check to make sure there is available disk space and memory
+* If you are using a server provider, please contact them for support on server start issues
+
+## I can't connect to my server
+* Check that your server is running
+* Check that you have the correct IP / port #
+* Check to see if other people can not connect in order to determine if it is just you
+
+## I get disconnected when I try to connect
+* Make sure the client and server version match exactly
+* Make sure you are whitelisted / not banned
+* Check to make sure server is not lagged out (cpu/memory)
+* Check server logs for clues
+* Try restarting server
+
+## My friends can't connect to the server on my home computer
+* You need to set up your home network to port forward so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+port+forward)
+* Once setup, you can check that port forwarding is working with this tool: [Open Port Check Tool](https://www.yougetsignal.com/tools/open-ports/) 
+
+
+
+
+## How do I become admin on my CraftTogether server?
+* Start your server. From the server console type "op <your_user_name>". You can now switch to creative mode and run server commands. You do not need to restart server for this to take effect.
+
+# I didn't find the answer to my problem on this page
+## Ask your question on the [CraftTogether Discord.](https://discord.gg/HZgrxSm) 
+* For best results, just ask the question directly, do not ask if you can ask a question. 
+* Please allow time for a response, people will try to help when they can.
