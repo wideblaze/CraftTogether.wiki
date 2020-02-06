@@ -28,7 +28,7 @@
 
 # Lag Issues:
 ## My Computer is a Potato
-* DigSite minimum recommended RAM is 4GB
+* CraftTogether minimum recommended RAM is 4GB
 * However, it's a fairly lightweight pack and can run on as low as 2GB if you modify your video settings.
 ### Video Settings for potatoes:
 * Particles: Minimum
